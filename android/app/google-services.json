@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "538465403686",
+    "project_id": "gentaskor-9b741",
+    "storage_bucket": "gentaskor-9b741.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538465403686:android:ea326a2979e17fb06777e7",
+        "android_client_info": {
+          "package_name": "com.example.gen_taskor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0OEEyoUd3EMGWdYoEjL1Hzx0eK1OMRkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
